@@ -27,6 +27,6 @@ For a macro-free query, paste [Summary.pq](Summary.pq) into a blank query’s Ad
 
 ## Project credit
 
-Bailey Beiting, Ellie Phan and Lily Korecky developed the original Group 3 planner. I worked on the dashboard, charts, data preparation and formulas. This portfolio version adds a web dashboard and optional automation to the original analysis.
+Bailey Beiting, Ellie Phan and Lily Korecky developed the original Group 3 planner. I worked on the dashboard, charts, data preparation and formulas.
 
 Group 3 • Bailey Beiting, Ellie Phan and Lily Korecky

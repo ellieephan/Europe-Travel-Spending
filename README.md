@@ -4,9 +4,9 @@
 
 [Open the interactive dashboard](https://ellieephan.github.io/Europe-Travel-Spending/) · [Download Excel](Dashboard.xlsx?raw=true) · [View summary data](summary.csv)
 
-[![The cost of a city break — €415,695 sample spending](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Travel)
+[![The cost of a city break — €415,695 sample spending](overview.svg)](https://ellieephan.github.io/Europe-Travel-Spending/)
 
-**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Travel)** · Expand any comparison below to stay on GitHub.
+**[Explore spending by city](https://ellieephan.github.io/Europe-Travel-Spending/)** · Expand any comparison below to stay on GitHub.
 
 <details>
 <summary><b>All</b> · €415,695 sample spending</summary>

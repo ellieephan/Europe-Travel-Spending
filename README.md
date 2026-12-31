@@ -1,4 +1,4 @@
-# European travel spending
+# European Travel Spending
 
 **Which expenses account for the most spending in each city?**
 
